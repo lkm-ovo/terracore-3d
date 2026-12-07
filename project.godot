@@ -1,0 +1,27 @@
+; Engine configuration file.
+
+config_version=5
+
+[application]
+
+config/name="星核绿洲 3D · TerraCore 3D"
+config/description="3D 星球科幻探索与基地改造模拟经营游戏"
+run/main_scene="res://scenes/main.tscn"
+config/features=PackedStringArray("4.3", "Forward Plus")
+config/icon="res://icon.svg"
+
+[autoload]
+
+SfxManager="*res://scripts/sfx_manager.gd"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[rendering]
+
+renderer/rendering_method="forward_plus"
+anti_aliasing/quality/msaa_3d=2

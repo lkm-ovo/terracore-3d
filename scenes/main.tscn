@@ -1,0 +1,54 @@
+[gd_scene load_steps=10 format=3]
+
+[ext_resource type="Script" path="res://scripts/main_3d.gd" id="1_main3d"]
+[ext_resource type="Script" path="res://scripts/planet_world_3d.gd" id="2_world"]
+[ext_resource type="Script" path="res://scripts/astronaut_controller.gd" id="3_astro"]
+[ext_resource type="Script" path="res://scripts/base_network.gd" id="4_net"]
+[ext_resource type="Script" path="res://scripts/rover_controller.gd" id="5_rover"]
+[ext_resource type="Script" path="res://scripts/starship_controller.gd" id="6_ship"]
+[ext_resource type="Script" path="res://scripts/orbital_station.gd" id="7_station"]
+[ext_resource type="Script" path="res://scripts/station_interior.gd" id="8_interior"]
+[ext_resource type="Script" path="res://scripts/endgame_home.gd" id="9_home"]
+
+[node name="Main3D" type="Node3D"]
+script = ExtResource("1_main3d")
+
+[node name="PlanetWorld" type="Node3D" parent="."]
+script = ExtResource("2_world")
+
+[node name="BaseNetwork" type="Node3D" parent="."]
+script = ExtResource("4_net")
+
+[node name="EndgameHome" type="Node3D" parent="."]
+script = ExtResource("9_home")
+
+[node name="OrbitalStation" type="Node3D" parent="."]
+script = ExtResource("7_station")
+
+[node name="StationInterior" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2600)
+script = ExtResource("8_interior")
+
+[node name="Astronaut" type="CharacterBody3D" parent="."]
+script = ExtResource("3_astro")
+
+[node name="Rover" type="CharacterBody3D" parent="."]
+script = ExtResource("5_rover")
+
+[node name="Starship" type="Node3D" parent="."]
+script = ExtResource("6_ship")
+
+[node name="Camera3D" type="Camera3D" parent="."]
+fov = 58.0
+far = 5500.0
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="UIRoot" type="Control" parent="CanvasLayer"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
