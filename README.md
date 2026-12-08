@@ -2,7 +2,11 @@
 
 一款用 Godot 制作的 3D 星球探索与基地经营游戏。驾驶探测车采矿、建设供电和生产设施，逐步为荒芜星球带来海洋和生物。也可以乘星舰前往轨道空间站，或从星图查看其他星球。
 
-## 本地运行
+## 直接下载游玩
+
+Windows 64 位玩家可以从 [GitHub Releases](https://github.com/lkm-ovo/terracore-3d/releases/latest) 下载 Windows ZIP。完整解压后，双击 `TerraCore-3D.exe` 即可开始游戏，无需安装 Godot。
+
+## 从源码运行
 
 1. 下载或克隆仓库，用 Godot 4.7.2 导入 `project.godot`。
 2. 等待资源导入完成，按 **F5** 运行项目。
